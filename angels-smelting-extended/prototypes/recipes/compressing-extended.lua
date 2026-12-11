@@ -22,7 +22,7 @@ for metal,properties in pairs(ASE.tables.coil_metals) do
     {
       type = "recipe",
       name = "angels-roll-"..metal.."-casting",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting", },
       subgroup = sgrp,
       energy_required = 4,
       enabled = false,
@@ -47,7 +47,7 @@ for metal,properties in pairs(ASE.tables.coil_metals) do
     {
       type = "recipe",
       name = "angels-roll-"..metal.."-converting",
-      category = "advanced-crafting",
+      categories = { "advanced-crafting", },
       subgroup = sgrp,
       energy_required = 0.5,
       enabled = false,
@@ -66,6 +66,7 @@ for metal,properties in pairs(ASE.tables.coil_metals) do
         {
           icon = "__angels-smelting-extended__/graphics/icons/roll-blank.png",
           tint = properties.tint,
+          icon_size = 32,
           scale = 0.4375,
           shift = {-10, -10}
         }
@@ -77,7 +78,7 @@ for metal,properties in pairs(ASE.tables.coil_metals) do
     {
       type = "recipe",
       name = "angels-roll-"..metal.."-casting-fast",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting", },
       subgroup = sgrp,
       energy_required = 2,
       enabled = false,

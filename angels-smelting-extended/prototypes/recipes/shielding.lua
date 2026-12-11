@@ -3,7 +3,7 @@ local function add_water_casting_recipe(metal)
     {
       type = "recipe",
       name = "angels-shielding-coil-" .. metal .. "-casting",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting" },
       subgroup = "angels-" .. metal .. "-casting" or "angels-alloys-casting",
       energy_required = 4,
       enabled = false,
@@ -26,7 +26,7 @@ local function add_coolant_casting_recipe(metal)
     {
       type = "recipe",
       name = "angels-shielding-coil-" .. metal .. "-casting-fast",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting" },
       subgroup = "angels-" .. metal .. "-casting" or "angels-alloys-casting",
       energy_required = 2,
       enabled = false,
@@ -51,7 +51,7 @@ local function add_cutting_recipe(metal, tier)
     {
       type = "recipe",
       name = "angels-shielding-coil-" .. metal .. "-converting",
-      category = mods["bobelectronics"] and "electronics" or "crafting",
+      categories = { mods["bobelectronics"] and "electronics" or "crafting" },
       subgroup = "angels-" .. metal .. "-casting" or "angels-alloys-casting",
       energy_required = 1,
       enabled = false,
@@ -78,7 +78,7 @@ if mods["angelsindustries"] and angelsmods.industries.components then
     {
       type = "recipe",
       name = "angels-shielding-coil-copper-casting",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting" },
       subgroup = "angels-copper-casting",
       energy_required = 4,
       enabled = false,
@@ -99,7 +99,7 @@ if mods["angelsindustries"] and angelsmods.industries.components then
     {
       type = "recipe",
       name = "angels-shielding-coil-copper-casting-fast",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting" },
       subgroup = "angels-copper-casting",
       energy_required = 2,
       enabled = false,
@@ -153,7 +153,7 @@ if angelsmods.trigger.smelting_products["tin"].wire and data.raw.item["insulated
     {
       type = "recipe",
       name = "angels-wire-coil-insulated-casting",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting" },
       subgroup = "angels-insulated-wire-casting",
       energy_required = 4,
       enabled = false,
@@ -172,7 +172,7 @@ if angelsmods.trigger.smelting_products["tin"].wire and data.raw.item["insulated
     {
       type = "recipe",
       name = "angels-wire-coil-insulated-casting-fast",
-      category = "angels-strand-casting",
+      categories = { "angels-strand-casting" },
       subgroup = "angels-insulated-wire-casting",
       energy_required = 2,
       enabled = false,
@@ -193,7 +193,7 @@ if angelsmods.trigger.smelting_products["tin"].wire and data.raw.item["insulated
     {
       type = "recipe",
       name = "angels-wire-coil-insulated-converting",
-      category = mods["bobelectronics"] and "electronics" or "crafting",
+      categories = { mods["bobelectronics"] and "electronics" or "crafting" },
       subgroup = "angels-insulated-wire-casting",
       energy_required = 1,
       enabled = false,
