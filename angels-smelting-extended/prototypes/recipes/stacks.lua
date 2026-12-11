@@ -4,7 +4,7 @@ if mods["angelsindustries"] and angelsmods.industries.components then
         {
             type = "recipe",
             name = "girder-stack-casting",
-            category = "angels-strand-casting",
+            categories = { "angels-strand-casting" },
             subgroup = "angels-iron-casting",
             energy_required = 4,
             enabled = false,
@@ -20,7 +20,7 @@ if mods["angelsindustries"] and angelsmods.industries.components then
         {
             type = "recipe",
             name = "girder-stack-casting-fast",
-            category = "angels-strand-casting",
+            categories = { "angels-strand-casting" },
             subgroup = "angels-iron-casting",
             energy_required = 2,
             enabled = false,
@@ -38,7 +38,7 @@ if mods["angelsindustries"] and angelsmods.industries.components then
         {
             type = "recipe",
             name = "angels-girder-stack-converting",
-            category = "advanced-crafting",
+            categories = { "advanced-crafting" },
             subgroup = "angels-iron-casting",
             energy_required = 0.5,
             enabled = false,

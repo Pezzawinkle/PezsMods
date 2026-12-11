@@ -6,7 +6,7 @@ data:extend(
   {
     type = "recipe",
     name = "angels-iron-pipe-casting",
-    category = "angels-casting",
+    categories = { "angels-casting" },
     subgroup = "angels-iron-casting",
     localised_name = { "recipe-name.reg-casting", { "lookup.iron"}, "pipe"},
     energy_required = 4,
@@ -23,7 +23,7 @@ data:extend(
   {
     type = "recipe",
     name = "angels-iron-pipe-to-ground-casting",
-    category = "angels-casting",
+    categories = { "angels-casting" },
     subgroup = "angels-iron-casting",
     localised_name = { "recipe-name.reg-casting", { "lookup.iron"}, "pipe-to-ground"},
     energy_required = 2,
@@ -74,9 +74,9 @@ if mods["boblogistics"] and mods["bobplates"] then
     --tungsten-fixes
     if metal == "tungsten" then
       m_pipe.ingredients[1] = { type = "item", name = "angels-casting-powder-tungsten", amount = 4}
-      m_pipe.category = "angels-sintering"
+      m_pipe.categories = { "angels-sintering" }
       u_pipe.ingredients[1] = { type = "item", name = "angels-casting-powder-tungsten", amount = ug_multi[metal]}
-      u_pipe.category = "angels-sintering"
+      u_pipe.categories = { "angels-sintering" }
     end
     --plastic
     if metal == "plastic" then
@@ -89,20 +89,20 @@ if mods["boblogistics"] and mods["bobplates"] then
     if metal == "copper-tungsten" then
       m_pipe.ingredients[1] = { type = "item", name = "bob-powdered-tungsten", amount = 3}
       m_pipe.ingredients[2] = { type = "item", name = "angels-powder-copper", amount = 1}
-      m_pipe.category = "angels-sintering"
+      m_pipe.categories = { "angels-sintering" }
       m_pipe.subgroup = "angels-alloys-casting"
       u_pipe.ingredients[1] = { type = "item", name = "bob-powdered-tungsten", amount = ug_multi[metal]*3}
       u_pipe.ingredients[2] = { type = "item", name = "angels-powder-copper", amount = ug_multi[metal]*2}
-      u_pipe.category = "angels-sintering"
+      u_pipe.categories = { "angels-sintering" }
       u_pipe.subgroup = "angels-alloys-casting"
     end
     --ceramic
     if metal == "ceramic" then
       m_pipe.ingredients[1] = { type = "item", name = "bob-silicon-nitride", amount = 4}
-      m_pipe.category = "angels-sintering"
+      m_pipe.categories = { "angels-sintering" }
       m_pipe.subgroup = "angels-alloys-casting"
       u_pipe.ingredients[1] = { type = "item", name = "bob-silicon-nitride", amount = ug_multi[metal]}
-      u_pipe.category = "angels-sintering"
+      u_pipe.categories = { "angels-sintering" }
       u_pipe.subgroup = "angels-alloys-casting"
     end
     m_pipe.localised_name = { "recipe-name.reg-casting", { "lookup."..metal}, "pipe"}
@@ -116,7 +116,7 @@ data:extend({
   {
     type = "recipe",
     name = "ASE-sand-die",
-    category = "angels-sintering",
+    categories = { "angels-sintering" },
     subgroup = "angels-mold-casting",
     energy_required = 8,
     enabled = false,
@@ -153,7 +153,7 @@ data:extend({
   {
     type = "recipe",
     name = "ASE-metal-die",
-    category = "angels-sintering",
+    categories = { "angels-sintering" },
     subgroup = "angels-mold-casting",
     icons = angelsmods.functions.add_number_icon_layer(
       {
@@ -191,7 +191,7 @@ data:extend({
   {
     type = "recipe",
     name = "ASE-metal-die-wash",
-    category = "crafting-with-fluid",
+    categories = { "crafting-with-fluid" },
     subgroup = "angels-mold-casting",
     energy_required = 8,
     enabled =false,
@@ -216,7 +216,7 @@ data:extend(
   {
     type = "recipe",
     name = "angels-iron-gear-wheel-casting",
-    category = "angels-casting",
+    categories = { "angels-casting" },
     subgroup = "angels-iron-casting",
     localised_name = {"recipe-name.reg-casting", { "lookup.iron"}, "Gear Wheel"},
     energy_required = 2,
@@ -233,7 +233,7 @@ data:extend(
   {
     type = "recipe",
     name = "ASE-iron-gear-casting-expendable",
-    category = "angels-casting",
+    categories = { "angels-casting" },
     subgroup = "angels-iron-casting",
     localised_name = { "recipe-name.sand-casting", { "lookup.iron"}, "Gear Wheel"},
     energy_required = 0.5,
@@ -268,7 +268,7 @@ data:extend(
   {
     type = "recipe",
     name = "ASE-iron-gear-casting-advanced",
-    category = "angels-casting",
+    categories = { "angels-casting" },
     subgroup = "angels-iron-casting",
     localised_name = { "recipe-name.die-casting", { "lookup.iron"}, "Gear Wheel"},
     energy_required = 0.5,
@@ -346,11 +346,11 @@ for n,metal in pairs(ASE.tables.gears) do
     --tungsten-fixes
     if metal == "tungsten" then
       m_gear1.ingredients[1] = { type = "item", name = "angels-casting-powder-tungsten", amount = 12}
-      m_gear1.category = "angels-sintering"
+      m_gear1.categories = { "angels-sintering" }
       m_gear2.ingredients[1] = { type = "item", name = "angels-casting-powder-tungsten", amount = 12}
-      m_gear2.category = "angels-sintering"
+      m_gear2.categories = { "angels-sintering" }
       m_gear3.ingredients[1] = { type = "item", name = "angels-casting-powder-tungsten", amount = 12}
-      m_gear3.category = "angels-sintering"
+      m_gear3.categories = { "angels-sintering" }
     end
     data:extend({m_gear1,m_gear2,m_gear3})
   end
@@ -397,11 +397,11 @@ if mods["angelsindustries"] and (angelsmods.industries.components or angelsmods.
     --tungsten-fixes
     if i.metal=="tungsten" then
       m_inter1.ingredients[1] = { type = "item", name = "casting-powder-tungsten", amount = 4*i.cost}
-      m_inter1.category = "angels-sintering"
+      m_inter1.categories = { "angels-sintering" }
       m_inter2.ingredients[1] = { type = "item", name = "casting-powder-tungsten", amount = 6*i.cost}
-      m_inter2.category = "angels-sintering"
+      m_inter2.categories = { "angels-sintering" }
       m_inter3.ingredients[1] = { type = "item", name = "casting-powder-tungsten", amount = 8*i.cost}
-      m_inter3.category = "angels-sintering"
+      m_inter3.categories = { "angels-sintering" }
     end
     data:extend({m_inter1,m_inter2,m_inter3})
   end
